@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @mrunion, a digital products architect
-- 👀 I’m interested in Cloud (AWS primarily) and cross-platform software development
+- 👀 I’m always interested in cross-platform software development
 - 💞️ I’m looking to collaborate on nothing at the moment -- work keeps me too busy!
 - 📫 How to reach me -- leaving a message here is fine.
 
